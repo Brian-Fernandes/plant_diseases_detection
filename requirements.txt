@@ -1,6 +1,6 @@
-streamlit
-tensorflow-cpu
-huggingface_hub
-pillow
-numpy
-matplotlib
+huggingface_hub==2.8.0
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+streamlit==1.68.0
+tensorflow-cpu==2.22.1
